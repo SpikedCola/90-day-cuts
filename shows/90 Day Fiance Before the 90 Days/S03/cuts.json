@@ -1,0 +1,477 @@
+{
+ "format": 1,
+ "show": "90 Day Fiance: Before the 90 Days",
+ "season": 3,
+ "couples": {
+  "REBECCA_and_ZIED": {
+   "title": "Rebecca & Zied"
+  },
+  "CAESAR_and_MARIA": {
+   "title": "Caesar & Maria"
+  },
+  "AVERY_and_OMAR": {
+   "title": "Avery & Omar"
+  },
+  "DARCEY_and_TOM": {
+   "title": "Darcey & Tom"
+  },
+  "TIM_and_JENIFFER": {
+   "title": "Tim & Jeniffer"
+  },
+  "ANGELA_and_MICHAEL": {
+   "title": "Angela & Michael"
+  },
+  "BENJAMIN_and_AKINYI": {
+   "title": "Benjamin & Akinyi"
+  }
+ },
+ "skipped": {
+  "S03E14": "Tell-All part 1",
+  "S03E15": "Tell-All part 2"
+ },
+ "episodes": {
+  "S03E01": {
+   "title": "Crazy in Love",
+   "source": {
+    "file": "90.Day.Fiance.Before.the.90.Days.S03E01.Crazy.in.Love.1080p.AMZN.WEB-DL.DDP2.0.H.264-NTb.mkv",
+    "size": 6532542146,
+    "duration": 5137.504
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:02:50.379", "label": "COLD_OPEN"},
+    {"start": "0:02:50.379", "end": "0:09:25.732", "label": "REBECCA_and_ZIED"},
+    {"start": "0:09:25.732", "end": "0:14:58.356", "label": "CAESAR_and_MARIA"},
+    {"start": "0:14:58.356", "end": "0:15:30.847", "label": "COMING_UP"},
+    {"start": "0:15:30.847", "end": "0:23:09.720", "label": "AVERY_and_OMAR"},
+    {"start": "0:23:09.720", "end": "0:30:30.540", "label": "DARCEY_and_TOM"},
+    {"start": "0:30:30.540", "end": "0:30:56.810", "label": "COMING_UP"},
+    {"start": "0:30:56.810", "end": "0:33:55.240", "label": "REBECCA_and_ZIED"},
+    {"start": "0:33:55.240", "end": "0:39:00.590", "label": "CAESAR_and_MARIA"},
+    {"start": "0:39:00.590", "end": "0:39:13.770", "label": "COMING_UP"},
+    {"start": "0:39:13.770", "end": "0:46:03.390", "label": "TIM_and_JENIFFER"},
+    {"start": "0:46:03.390", "end": "0:46:31.370", "label": "COMING_UP"},
+    {"start": "0:46:31.370", "end": "0:51:29.670", "label": "DARCEY_and_TOM"},
+    {"start": "0:51:29.670", "end": "0:55:19.530", "label": "REBECCA_and_ZIED"},
+    {"start": "0:55:19.530", "end": "0:55:46.220", "label": "COMING_UP"},
+    {"start": "0:55:46.220", "end": "0:58:46.860", "label": "CAESAR_and_MARIA"},
+    {"start": "0:58:46.860", "end": "1:02:46.970", "label": "TIM_and_JENIFFER"},
+    {"start": "1:02:46.970", "end": "1:03:12.330", "label": "COMING_UP"},
+    {"start": "1:03:12.330", "end": "1:09:14.900", "label": "AVERY_and_OMAR"},
+    {"start": "1:09:14.900", "end": "1:09:40.720", "label": "COMING_UP"},
+    {"start": "1:09:40.720", "end": "1:15:04.790", "label": "DARCEY_and_TOM"},
+    {"start": "1:15:04.790", "end": "1:17:58.380", "label": "REBECCA_and_ZIED"},
+    {"start": "1:17:58.380", "end": "1:18:13.230", "label": "COMING_UP"},
+    {"start": "1:18:13.230", "end": "1:23:19.370", "label": "CAESAR_and_MARIA"},
+    {"start": "1:23:19.370", "end": "1:25:37.504", "label": "PREVIEW"}
+   ]
+  },
+  "S03E02": {
+   "title": "Pack Your Bags",
+   "source": {
+    "file": "90.Day.Fiance.Before.The.90.Days.S03E02.Pack.Your.Bags.1080p.AMZN.WEB-DL.DDP2.0.H.264-NTb.mkv",
+    "size": 6287063124,
+    "duration": 5137.504
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:02:38.700", "label": "COLD_OPEN"},
+    {"start": "0:02:38.700", "end": "0:07:34.704", "label": "AVERY_and_OMAR"},
+    {"start": "0:07:34.704", "end": "0:10:33.883", "label": "CAESAR_and_MARIA"},
+    {"start": "0:10:33.883", "end": "0:18:41.370", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:18:41.370", "end": "0:19:04.770", "label": "COMING_UP"},
+    {"start": "0:19:04.770", "end": "0:24:41.560", "label": "REBECCA_and_ZIED"},
+    {"start": "0:24:41.560", "end": "0:30:21.900", "label": "DARCEY_and_TOM"},
+    {"start": "0:30:21.900", "end": "0:30:33.250", "label": "COMING_UP"},
+    {"start": "0:30:33.250", "end": "0:36:12.090", "label": "TIM_and_JENIFFER"},
+    {"start": "0:36:12.090", "end": "0:36:41.620", "label": "COMING_UP"},
+    {"start": "0:36:41.620", "end": "0:40:39.850", "label": "REBECCA_and_ZIED"},
+    {"start": "0:40:39.850", "end": "0:44:48.020", "label": "AVERY_and_OMAR"},
+    {"start": "0:44:48.020", "end": "0:45:08.040", "label": "COMING_UP"},
+    {"start": "0:45:08.040", "end": "0:49:35.100", "label": "DARCEY_and_TOM"},
+    {"start": "0:49:35.100", "end": "0:49:59.950", "label": "COMING_UP"},
+    {"start": "0:49:59.950", "end": "0:55:54.600", "label": "REBECCA_and_ZIED"},
+    {"start": "0:55:54.600", "end": "1:00:27.620", "label": "CAESAR_and_MARIA"},
+    {"start": "1:00:27.620", "end": "1:00:51.860", "label": "COMING_UP"},
+    {"start": "1:00:51.860", "end": "1:05:29.680", "label": "TIM_and_JENIFFER"},
+    {"start": "1:05:29.680", "end": "1:10:30.500", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:10:30.500", "end": "1:10:56.210", "label": "COMING_UP"},
+    {"start": "1:10:56.210", "end": "1:15:02.080", "label": "REBECCA_and_ZIED"},
+    {"start": "1:15:02.080", "end": "1:18:46.430", "label": "DARCEY_and_TOM"},
+    {"start": "1:18:46.430", "end": "1:19:00.440", "label": "COMING_UP"},
+    {"start": "1:19:00.440", "end": "1:24:29.570", "label": "AVERY_and_OMAR"},
+    {"start": "1:24:29.570", "end": "1:25:37.504", "label": "PREVIEW"}
+   ]
+  },
+  "S03E03": {
+   "title": "Little Lies",
+   "source": {
+    "file": "90.Day.Fiance.Before.The.90.Days.S03E03.Little.Lies.1080p.AMZN.WEB-DL.DDP2.0.H.264-NTb.mkv",
+    "size": 6286846475,
+    "duration": 5137.568
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:02:28.273", "label": "COLD_OPEN"},
+    {"start": "0:02:28.273", "end": "0:08:38.143", "label": "AVERY_and_OMAR"},
+    {"start": "0:08:38.143", "end": "0:13:52.915", "label": "DARCEY_and_TOM"},
+    {"start": "0:13:52.915", "end": "0:14:18.441", "label": "COMING_UP"},
+    {"start": "0:14:18.441", "end": "0:18:19.270", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:18:19.270", "end": "0:22:59.090", "label": "REBECCA_and_ZIED"},
+    {"start": "0:22:59.090", "end": "0:23:08.640", "label": "COMING_UP"},
+    {"start": "0:23:08.640", "end": "0:30:13.270", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "0:30:13.270", "end": "0:30:36.380", "label": "COMING_UP"},
+    {"start": "0:30:36.380", "end": "0:35:20.910", "label": "CAESAR_and_MARIA"},
+    {"start": "0:35:20.910", "end": "0:38:52.790", "label": "AVERY_and_OMAR"},
+    {"start": "0:38:52.790", "end": "0:38:57.880", "label": "BUMPER"},
+    {"start": "0:38:57.880", "end": "0:42:24.620", "label": "AVERY_and_OMAR"},
+    {"start": "0:42:24.620", "end": "0:45:58.380", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:45:58.380", "end": "0:46:21.990", "label": "COMING_UP"},
+    {"start": "0:46:21.990", "end": "0:53:07.730", "label": "DARCEY_and_TOM"},
+    {"start": "0:53:07.730", "end": "0:57:58.470", "label": "REBECCA_and_ZIED"},
+    {"start": "0:57:58.470", "end": "0:58:17.280", "label": "COMING_UP"},
+    {"start": "0:58:17.280", "end": "1:03:08.080", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "1:03:08.080", "end": "1:07:06.440", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:07:06.440", "end": "1:07:32.340", "label": "COMING_UP"},
+    {"start": "1:07:32.340", "end": "1:11:15.810", "label": "AVERY_and_OMAR"},
+    {"start": "1:11:15.810", "end": "1:17:49.040", "label": "DARCEY_and_TOM"},
+    {"start": "1:17:49.040", "end": "1:18:03.260", "label": "COMING_UP"},
+    {"start": "1:18:03.260", "end": "1:24:28.110", "label": "CAESAR_and_MARIA"},
+    {"start": "1:24:28.110", "end": "1:25:37.568", "label": "PREVIEW"}
+   ]
+  },
+  "S03E04": {
+   "title": "Love is a Battlefield",
+   "source": {
+    "file": "90.Day.Fiance.Before.The.90.Days.S03E04.Love.is.a.Battlefield.1080p.AMZN.WEB-DL.DDP2.0.H.264-NTb.mkv",
+    "size": 6269576031,
+    "duration": 5137.568
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:02:41.078", "label": "COLD_OPEN"},
+    {"start": "0:02:41.078", "end": "0:08:01.398", "label": "REBECCA_and_ZIED"},
+    {"start": "0:08:01.398", "end": "0:13:57.837", "label": "TIM_and_JENIFFER"},
+    {"start": "0:13:57.837", "end": "0:14:21.736", "label": "COMING_UP"},
+    {"start": "0:14:21.736", "end": "0:19:10.206", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "0:19:10.206", "end": "0:25:16.430", "label": "DARCEY_and_TOM"},
+    {"start": "0:25:16.430", "end": "0:25:43.460", "label": "COMING_UP"},
+    {"start": "0:25:43.460", "end": "0:31:00.190", "label": "AVERY_and_OMAR"},
+    {"start": "0:31:00.190", "end": "0:36:23.350", "label": "CAESAR_and_MARIA"},
+    {"start": "0:36:23.350", "end": "0:36:46.910", "label": "COMING_UP"},
+    {"start": "0:36:46.910", "end": "0:42:21.620", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "0:42:21.620", "end": "0:47:01.530", "label": "REBECCA_and_ZIED"},
+    {"start": "0:47:01.530", "end": "0:47:15.080", "label": "COMING_UP"},
+    {"start": "0:47:15.080", "end": "0:52:35.190", "label": "TIM_and_JENIFFER"},
+    {"start": "0:52:35.190", "end": "0:53:09.770", "label": "COMING_UP"},
+    {"start": "0:53:09.770", "end": "0:59:31.360", "label": "DARCEY_and_TOM"},
+    {"start": "0:59:31.360", "end": "1:05:08.570", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "1:05:08.570", "end": "1:05:22.290", "label": "COMING_UP"},
+    {"start": "1:05:22.290", "end": "1:10:29.600", "label": "AVERY_and_OMAR"},
+    {"start": "1:10:29.600", "end": "1:10:55.170", "label": "COMING_UP"},
+    {"start": "1:10:55.170", "end": "1:14:11.030", "label": "CAESAR_and_MARIA"},
+    {"start": "1:14:11.030", "end": "1:19:04.950", "label": "TIM_and_JENIFFER"},
+    {"start": "1:19:04.950", "end": "1:19:18.710", "label": "COMING_UP"},
+    {"start": "1:19:18.710", "end": "1:24:16.130", "label": "REBECCA_and_ZIED"},
+    {"start": "1:24:16.130", "end": "1:25:37.568", "label": "PREVIEW"}
+   ]
+  },
+  "S03E05": {
+   "title": "The Rest is Still Unwritten",
+   "source": {
+    "file": "90.Day.Fiance.Before.The.90.Days.S03E05.The.Rest.is.Still.Unwritten.1080p.AMZN.WEB-DL.DDP2.0.H.264-NTb.mkv",
+    "size": 6312027849,
+    "duration": 5137.824
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:02:57.719", "label": "COLD_OPEN"},
+    {"start": "0:02:57.719", "end": "0:05:53.186", "label": "REBECCA_and_ZIED"},
+    {"start": "0:05:53.186", "end": "0:12:28.790", "label": "DARCEY_and_TOM"},
+    {"start": "0:12:28.790", "end": "0:12:54.399", "label": "COMING_UP"},
+    {"start": "0:12:54.399", "end": "0:16:55.470", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "0:16:55.470", "end": "0:22:35.350", "label": "AVERY_and_OMAR"},
+    {"start": "0:22:35.350", "end": "0:23:12.600", "label": "COMING_UP"},
+    {"start": "0:23:12.600", "end": "0:27:01.870", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:27:01.870", "end": "0:33:34.260", "label": "TIM_and_JENIFFER"},
+    {"start": "0:33:34.260", "end": "0:33:43.020", "label": "COMING_UP"},
+    {"start": "0:33:43.020", "end": "0:38:57.000", "label": "CAESAR_and_MARIA"},
+    {"start": "0:38:57.000", "end": "0:39:09.390", "label": "COMING_UP"},
+    {"start": "0:39:09.390", "end": "0:43:13.380", "label": "AVERY_and_OMAR"},
+    {"start": "0:43:13.380", "end": "0:43:40.580", "label": "COMING_UP"},
+    {"start": "0:43:40.580", "end": "0:49:24.800", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:49:24.800", "end": "0:54:49.490", "label": "TIM_and_JENIFFER"},
+    {"start": "0:54:49.490", "end": "0:55:10.180", "label": "COMING_UP"},
+    {"start": "0:55:10.180", "end": "0:59:34.110", "label": "AVERY_and_OMAR"},
+    {"start": "0:59:34.110", "end": "1:05:58.950", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "1:05:58.950", "end": "1:06:28.690", "label": "COMING_UP"},
+    {"start": "1:06:28.690", "end": "1:12:30.260", "label": "DARCEY_and_TOM"},
+    {"start": "1:12:30.260", "end": "1:19:00.940", "label": "REBECCA_and_ZIED"},
+    {"start": "1:19:00.940", "end": "1:19:16.210", "label": "COMING_UP"},
+    {"start": "1:19:16.210", "end": "1:24:13.470", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:24:13.470", "end": "1:25:37.824", "label": "PREVIEW"}
+   ]
+  },
+  "S03E06": {
+   "title": "Secret Secret I Got A Secret",
+   "source": {
+    "file": "90.Day.Fiance.Before.The.90.Days.S03E06.Secret.Secret.I.Got.A.Secret.1080p.AMZN.WEB-DL.DDP2.0.H.264-NTb.mkv",
+    "size": 6266307059,
+    "duration": 5137.568
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:03:21.451", "label": "COLD_OPEN"},
+    {"start": "0:03:21.451", "end": "0:09:39.287", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:09:39.287", "end": "0:15:30.930", "label": "REBECCA_and_ZIED"},
+    {"start": "0:15:30.930", "end": "0:15:53.161", "label": "COMING_UP"},
+    {"start": "0:15:53.161", "end": "0:20:36.440", "label": "TIM_and_JENIFFER"},
+    {"start": "0:20:36.440", "end": "0:25:50.420", "label": "CAESAR_and_MARIA"},
+    {"start": "0:25:50.420", "end": "0:26:13.030", "label": "COMING_UP"},
+    {"start": "0:26:13.030", "end": "0:30:48.220", "label": "DARCEY_and_TOM"},
+    {"start": "0:30:48.220", "end": "0:37:01.640", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "0:37:01.640", "end": "0:37:12.060", "label": "COMING_UP"},
+    {"start": "0:37:12.060", "end": "0:43:11.130", "label": "AVERY_and_OMAR"},
+    {"start": "0:43:11.130", "end": "0:43:41.160", "label": "COMING_UP"},
+    {"start": "0:43:41.160", "end": "0:49:34.680", "label": "TIM_and_JENIFFER"},
+    {"start": "0:49:34.680", "end": "0:55:57.480", "label": "DARCEY_and_TOM"},
+    {"start": "0:55:57.480", "end": "0:56:13.540", "label": "COMING_UP"},
+    {"start": "0:56:13.540", "end": "1:03:06.490", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "1:03:06.490", "end": "1:03:30.310", "label": "COMING_UP"},
+    {"start": "1:03:30.310", "end": "1:08:49.580", "label": "REBECCA_and_ZIED"},
+    {"start": "1:08:49.580", "end": "1:14:23.460", "label": "TIM_and_JENIFFER"},
+    {"start": "1:14:23.460", "end": "1:14:33.300", "label": "COMING_UP"},
+    {"start": "1:14:33.300", "end": "1:20:19.650", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:20:19.650", "end": "1:20:29.530", "label": "COMING_UP"},
+    {"start": "1:20:29.530", "end": "1:23:51.860", "label": "CAESAR_and_MARIA"},
+    {"start": "1:23:51.860", "end": "1:25:37.568", "label": "PREVIEW"}
+   ]
+  },
+  "S03E07": {
+   "title": "Under Pressure",
+   "source": {
+    "file": "90.Day.Fiance.Before.The.90.Days.S03E07.Under.Pressure.1080p.AMZN.WEB-DL.DDP2.0.H.264-NTb.mkv",
+    "size": 6311036934,
+    "duration": 5137.856
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:03:03.809", "label": "COLD_OPEN"},
+    {"start": "0:03:03.809", "end": "0:07:18.939", "label": "REBECCA_and_ZIED"},
+    {"start": "0:07:18.939", "end": "0:12:26.500", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:12:26.500", "end": "0:13:00.655", "label": "COMING_UP"},
+    {"start": "0:13:00.655", "end": "0:16:34.911", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "0:16:34.911", "end": "0:22:56.210", "label": "DARCEY_and_TOM"},
+    {"start": "0:22:56.210", "end": "0:23:25.650", "label": "COMING_UP"},
+    {"start": "0:23:25.650", "end": "0:29:20.760", "label": "CAESAR_and_MARIA"},
+    {"start": "0:29:20.760", "end": "0:29:59.550", "label": "COMING_UP"},
+    {"start": "0:29:59.550", "end": "0:35:04.850", "label": "TIM_and_JENIFFER"},
+    {"start": "0:35:04.850", "end": "0:38:10.000", "label": "AVERY_and_OMAR"},
+    {"start": "0:38:10.000", "end": "0:38:15.540", "label": "BUMPER"},
+    {"start": "0:38:15.540", "end": "0:40:51.490", "label": "AVERY_and_OMAR"},
+    {"start": "0:40:51.490", "end": "0:46:31.790", "label": "DARCEY_and_TOM"},
+    {"start": "0:46:31.790", "end": "0:47:01.780", "label": "COMING_UP"},
+    {"start": "0:47:01.780", "end": "0:53:20.280", "label": "REBECCA_and_ZIED"},
+    {"start": "0:53:20.280", "end": "0:57:33.700", "label": "TIM_and_JENIFFER"},
+    {"start": "0:57:33.700", "end": "0:58:02.310", "label": "COMING_UP"},
+    {"start": "0:58:02.310", "end": "1:03:27.390", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "1:03:27.390", "end": "1:09:54.070", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:09:54.070", "end": "1:10:20.680", "label": "COMING_UP"},
+    {"start": "1:10:20.680", "end": "1:17:29.440", "label": "DARCEY_and_TOM"},
+    {"start": "1:17:29.440", "end": "1:20:50.760", "label": "REBECCA_and_ZIED"},
+    {"start": "1:20:50.760", "end": "1:20:55.520", "label": "BUMPER"},
+    {"start": "1:20:55.520", "end": "1:24:12.260", "label": "REBECCA_and_ZIED"},
+    {"start": "1:24:12.260", "end": "1:25:37.856", "label": "PREVIEW"}
+   ]
+  },
+  "S03E08": {
+   "title": "True Colors",
+   "source": {
+    "file": "90.Day.Fiance.Before.The.90.Days.S03E08.True.Colors.1080p.AMZN.WEB-DL.DDP2.0.H.264-NTb.mkv",
+    "size": 6410162222,
+    "duration": 5137.312
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:02:56.343", "label": "COLD_OPEN"},
+    {"start": "0:02:56.343", "end": "0:07:39.209", "label": "AVERY_and_OMAR"},
+    {"start": "0:07:39.209", "end": "0:12:52.647", "label": "DARCEY_and_TOM"},
+    {"start": "0:12:52.647", "end": "0:13:12.625", "label": "COMING_UP"},
+    {"start": "0:13:12.625", "end": "0:19:06.520", "label": "TIM_and_JENIFFER"},
+    {"start": "0:19:06.520", "end": "0:23:45.420", "label": "REBECCA_and_ZIED"},
+    {"start": "0:23:45.420", "end": "0:24:12.280", "label": "COMING_UP"},
+    {"start": "0:24:12.280", "end": "0:28:56.780", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "0:28:56.780", "end": "0:33:56.160", "label": "CAESAR_and_MARIA"},
+    {"start": "0:33:56.160", "end": "0:34:20.980", "label": "COMING_UP"},
+    {"start": "0:34:20.980", "end": "0:39:09.470", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:39:09.470", "end": "0:45:10.330", "label": "TIM_and_JENIFFER"},
+    {"start": "0:45:10.330", "end": "0:45:26.350", "label": "COMING_UP"},
+    {"start": "0:45:26.350", "end": "0:51:36.050", "label": "AVERY_and_OMAR"},
+    {"start": "0:51:36.050", "end": "0:51:45.850", "label": "COMING_UP"},
+    {"start": "0:51:45.850", "end": "0:57:35.530", "label": "DARCEY_and_TOM"},
+    {"start": "0:57:35.530", "end": "0:57:58.470", "label": "COMING_UP"},
+    {"start": "0:57:58.470", "end": "1:02:05.220", "label": "REBECCA_and_ZIED"},
+    {"start": "1:02:05.220", "end": "1:07:50.360", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "1:07:50.360", "end": "1:08:15.090", "label": "COMING_UP"},
+    {"start": "1:08:15.090", "end": "1:12:28.970", "label": "TIM_and_JENIFFER"},
+    {"start": "1:12:28.970", "end": "1:17:59.760", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:17:59.760", "end": "1:18:13.020", "label": "COMING_UP"},
+    {"start": "1:18:13.020", "end": "1:24:24.000", "label": "AVERY_and_OMAR"},
+    {"start": "1:24:24.000", "end": "1:25:37.312", "label": "PREVIEW"}
+   ]
+  },
+  "S03E09": {
+   "title": "Out Of The Blue",
+   "source": {
+    "file": "90.Day.Fiance.Before.The.90.Days.S03E09.Out.Of.The.Blue.1080p.AMZN.WEB-DL.DDP2.0.H.264-NTb.mkv",
+    "size": 6424904450,
+    "duration": 5137.568
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:02:32.611", "label": "COLD_OPEN"},
+    {"start": "0:02:32.611", "end": "0:07:49.552", "label": "AVERY_and_OMAR"},
+    {"start": "0:07:49.552", "end": "0:13:18.631", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:13:18.631", "end": "0:13:44.991", "label": "COMING_UP"},
+    {"start": "0:13:44.991", "end": "0:19:02.930", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "0:19:02.930", "end": "0:25:19.310", "label": "DARCEY_and_TOM"},
+    {"start": "0:25:19.310", "end": "0:25:42.420", "label": "COMING_UP"},
+    {"start": "0:25:42.420", "end": "0:29:48.580", "label": "TIM_and_JENIFFER"},
+    {"start": "0:29:48.580", "end": "0:35:01.060", "label": "CAESAR_and_MARIA"},
+    {"start": "0:35:01.060", "end": "0:35:25.250", "label": "COMING_UP"},
+    {"start": "0:35:25.250", "end": "0:40:11.330", "label": "REBECCA_and_ZIED"},
+    {"start": "0:40:11.330", "end": "0:45:38.990", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "0:45:38.990", "end": "0:46:01.510", "label": "COMING_UP"},
+    {"start": "0:46:01.510", "end": "0:51:25.580", "label": "TIM_and_JENIFFER"},
+    {"start": "0:51:25.580", "end": "0:51:50.860", "label": "COMING_UP"},
+    {"start": "0:51:50.860", "end": "0:56:41.150", "label": "AVERY_and_OMAR"},
+    {"start": "0:56:41.150", "end": "1:02:42.430", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:02:42.430", "end": "1:02:54.730", "label": "COMING_UP"},
+    {"start": "1:02:54.730", "end": "1:09:11.270", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "1:09:11.270", "end": "1:09:34.800", "label": "COMING_UP"},
+    {"start": "1:09:34.800", "end": "1:15:01.830", "label": "REBECCA_and_ZIED"},
+    {"start": "1:15:01.830", "end": "1:19:15.500", "label": "TIM_and_JENIFFER"},
+    {"start": "1:19:15.500", "end": "1:19:29.100", "label": "COMING_UP"},
+    {"start": "1:19:29.100", "end": "1:24:12.260", "label": "DARCEY_and_TOM"},
+    {"start": "1:24:12.260", "end": "1:25:37.568", "label": "PREVIEW"}
+   ]
+  },
+  "S03E10": {
+   "title": "Treat Me Right",
+   "source": {
+    "file": "90.Day.Fiance.Before.The.90.Days.S03E10.Treat.Me.Right.1080p.AMZN.WEB-DL.DDP2.0.H.264-NTb.mkv",
+    "size": 6381614502,
+    "duration": 5137.568
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:02:58.637", "label": "COLD_OPEN"},
+    {"start": "0:02:58.637", "end": "0:08:35.640", "label": "DARCEY_and_TOM"},
+    {"start": "0:08:35.640", "end": "0:13:15.003", "label": "TIM_and_JENIFFER"},
+    {"start": "0:13:15.003", "end": "0:13:42.530", "label": "COMING_UP"},
+    {"start": "0:13:42.530", "end": "0:18:17.930", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "0:18:17.930", "end": "0:22:11.450", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:22:11.450", "end": "0:22:24.300", "label": "COMING_UP"},
+    {"start": "0:22:24.300", "end": "0:28:17.150", "label": "AVERY_and_OMAR"},
+    {"start": "0:28:17.150", "end": "0:28:42.220", "label": "COMING_UP"},
+    {"start": "0:28:42.220", "end": "0:33:53.990", "label": "REBECCA_and_ZIED"},
+    {"start": "0:33:53.990", "end": "0:39:04.840", "label": "CAESAR_and_MARIA"},
+    {"start": "0:39:04.840", "end": "0:39:26.200", "label": "COMING_UP"},
+    {"start": "0:39:26.200", "end": "0:45:09.710", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "0:45:09.710", "end": "0:45:44.780", "label": "COMING_UP"},
+    {"start": "0:45:44.780", "end": "0:51:32.050", "label": "DARCEY_and_TOM"},
+    {"start": "0:51:32.050", "end": "0:57:39.290", "label": "TIM_and_JENIFFER"},
+    {"start": "0:57:39.290", "end": "0:57:51.300", "label": "COMING_UP"},
+    {"start": "0:57:51.300", "end": "1:05:04.190", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:05:04.190", "end": "1:05:37.390", "label": "COMING_UP"},
+    {"start": "1:05:37.390", "end": "1:11:06.930", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "1:11:06.930", "end": "1:15:28.270", "label": "REBECCA_and_ZIED"},
+    {"start": "1:15:28.270", "end": "1:15:44.080", "label": "COMING_UP"},
+    {"start": "1:15:44.080", "end": "1:24:06.080", "label": "DARCEY_and_TOM"},
+    {"start": "1:24:06.080", "end": "1:25:37.568", "label": "PREVIEW"}
+   ]
+  },
+  "S03E11": {
+   "title": "Hard to Say Im Sorry",
+   "source": {
+    "file": "90.Day.Fiance.Before.The.90.Days.S03E11.Hard.to.Say.Im.Sorry.1080p.AMZN.WEB-DL.DDP2.0.H.264-NTb.mkv",
+    "size": 6422689062,
+    "duration": 5138.08
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:02:39.993", "label": "COLD_OPEN"},
+    {"start": "0:02:39.993", "end": "0:06:42.990", "label": "TIM_and_JENIFFER"},
+    {"start": "0:06:42.990", "end": "0:12:28.748", "label": "DARCEY_and_TOM"},
+    {"start": "0:12:28.748", "end": "0:12:53.439", "label": "COMING_UP"},
+    {"start": "0:12:53.439", "end": "0:18:06.210", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "0:18:06.210", "end": "0:23:45.470", "label": "AVERY_and_OMAR"},
+    {"start": "0:23:45.470", "end": "0:23:59.020", "label": "COMING_UP"},
+    {"start": "0:23:59.020", "end": "0:29:38.780", "label": "REBECCA_and_ZIED"},
+    {"start": "0:29:38.780", "end": "0:30:15.980", "label": "COMING_UP"},
+    {"start": "0:30:15.980", "end": "0:35:11.320", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:35:11.320", "end": "0:39:47.760", "label": "TIM_and_JENIFFER"},
+    {"start": "0:39:47.760", "end": "0:39:52.560", "label": "BUMPER"},
+    {"start": "0:39:52.560", "end": "0:41:36.200", "label": "TIM_and_JENIFFER"},
+    {"start": "0:41:36.200", "end": "0:47:11.910", "label": "AVERY_and_OMAR"},
+    {"start": "0:47:11.910", "end": "0:47:36.060", "label": "COMING_UP"},
+    {"start": "0:47:36.060", "end": "0:54:09.200", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "0:54:09.200", "end": "0:54:38.480", "label": "COMING_UP"},
+    {"start": "0:54:38.480", "end": "1:00:14.900", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:00:14.900", "end": "1:06:02.330", "label": "TIM_and_JENIFFER"},
+    {"start": "1:06:02.330", "end": "1:06:13.390", "label": "COMING_UP"},
+    {"start": "1:06:13.390", "end": "1:11:58.480", "label": "DARCEY_and_TOM"},
+    {"start": "1:11:58.480", "end": "1:12:22.380", "label": "COMING_UP"},
+    {"start": "1:12:22.380", "end": "1:18:50.890", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "1:18:50.890", "end": "1:23:57.450", "label": "REBECCA_and_ZIED"},
+    {"start": "1:23:57.450", "end": "1:25:38.080", "label": "PREVIEW"}
+   ]
+  },
+  "S03E12": {
+   "title": "King of My Heart",
+   "source": {
+    "file": "90.Day.Fiance.Before.the.90.Days.S03E12.King.of.My.Heart.1080p.AMZN.WEB-DL.DDP2.0.H.264-NTb.mkv",
+    "size": 6416314073,
+    "duration": 5137.184
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:03:17.114", "label": "COLD_OPEN"},
+    {"start": "0:03:17.114", "end": "0:08:28.299", "label": "REBECCA_and_ZIED"},
+    {"start": "0:08:28.299", "end": "0:15:39.313", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "0:15:39.313", "end": "0:16:01.043", "label": "COMING_UP"},
+    {"start": "0:16:01.043", "end": "0:19:29.750", "label": "CAESAR_and_MARIA"},
+    {"start": "0:19:29.750", "end": "0:23:48.970", "label": "AVERY_and_OMAR"},
+    {"start": "0:23:48.970", "end": "0:23:53.560", "label": "BUMPER"},
+    {"start": "0:23:53.560", "end": "0:28:41.890", "label": "AVERY_and_OMAR"},
+    {"start": "0:28:41.890", "end": "0:29:14.750", "label": "COMING_UP"},
+    {"start": "0:29:14.750", "end": "0:35:03.060", "label": "TIM_and_JENIFFER"},
+    {"start": "0:35:03.060", "end": "0:41:10.760", "label": "DARCEY_and_TOM"},
+    {"start": "0:41:10.760", "end": "0:41:15.470", "label": "BUMPER"},
+    {"start": "0:41:15.470", "end": "0:43:24.980", "label": "DARCEY_and_TOM"},
+    {"start": "0:43:24.980", "end": "0:51:14.200", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:51:14.200", "end": "0:51:41.720", "label": "COMING_UP"},
+    {"start": "0:51:41.720", "end": "0:55:44.970", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "0:55:44.970", "end": "0:59:32.940", "label": "CAESAR_and_MARIA"},
+    {"start": "0:59:32.940", "end": "0:59:48.960", "label": "COMING_UP"},
+    {"start": "0:59:48.960", "end": "1:05:51.240", "label": "TIM_and_JENIFFER"},
+    {"start": "1:05:51.240", "end": "1:06:27.110", "label": "COMING_UP"},
+    {"start": "1:06:27.110", "end": "1:11:05.600", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "1:11:05.600", "end": "1:17:33.940", "label": "AVERY_and_OMAR"},
+    {"start": "1:17:33.940", "end": "1:17:48.410", "label": "COMING_UP"},
+    {"start": "1:17:48.410", "end": "1:23:30.170", "label": "DARCEY_and_TOM"},
+    {"start": "1:23:30.170", "end": "1:25:37.184", "label": "PREVIEW"}
+   ]
+  },
+  "S03E13": {
+   "title": "Against All Odds",
+   "source": {
+    "file": "90.Day.Fiance.Before.The.90.Days.S03E13.Against.All.Odds.1080p.AMZN.WEB-DL.DDP2.0.H.264-NTb.mkv",
+    "size": 2955671624,
+    "duration": 2554.112
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:03:13.443", "label": "COLD_OPEN"},
+    {"start": "0:03:13.443", "end": "0:06:55.500", "label": "DARCEY_and_TOM"},
+    {"start": "0:06:55.500", "end": "0:11:38.948", "label": "BENJAMIN_and_AKINYI"},
+    {"start": "0:11:38.948", "end": "0:12:04.140", "label": "COMING_UP"},
+    {"start": "0:12:04.140", "end": "0:17:05.110", "label": "REBECCA_and_ZIED"},
+    {"start": "0:17:05.110", "end": "0:20:55.800", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:20:55.800", "end": "0:21:07.480", "label": "COMING_UP"},
+    {"start": "0:21:07.480", "end": "0:26:39.810", "label": "AVERY_and_OMAR"},
+    {"start": "0:26:39.810", "end": "0:27:11.170", "label": "COMING_UP"},
+    {"start": "0:27:11.170", "end": "0:31:27.840", "label": "REBECCA_and_ZIED"},
+    {"start": "0:31:27.840", "end": "0:35:43.270", "label": "DARCEY_and_TOM"},
+    {"start": "0:35:43.270", "end": "0:42:34.112", "label": "CAESAR_and_MARIA"}
+   ]
+  }
+ }
+}
