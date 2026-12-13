@@ -1,0 +1,395 @@
+{
+ "format": 1,
+ "show": "90 Day Fiance: Before the 90 Days",
+ "season": 2,
+ "couples": {
+  "ANGELA_and_MICHAEL": {
+   "title": "Angela & Michael"
+  },
+  "RACHEL_and_JON": {
+   "title": "Rachel & Jon"
+  },
+  "RICKY_and_XIMENA": {
+   "title": "Ricky & Ximena"
+  },
+  "DARCEY_and_JESSE": {
+   "title": "Darcey & Jesse"
+  },
+  "PAUL_and_KARINE": {
+   "title": "Paul & Karine"
+  },
+  "TARIK_and_HAZEL": {
+   "title": "Tarik & Hazel"
+  },
+  "MARTA_and_DAYA": {
+   "title": "Marta & Daya"
+  }
+ },
+ "skipped": {
+  "S02E10": "90 Day Live (studio talk show, no per-couple scenes)",
+  "S02E12": "Tell-All"
+ },
+ "episodes": {
+  "S02E01": {
+   "title": "And So It Begins",
+   "source": {
+    "file": "90.Day.Fiance.Before.the.90.Days.S02E01.And.So.It.Begins.1080p.WEB-DL.AAC2.0.H.264-BTN.mkv",
+    "size": 3265494934,
+    "duration": 5176.264
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:02:31.550", "label": "COLD_OPEN"},
+    {"start": "0:02:31.550", "end": "0:09:31.704", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:09:31.704", "end": "0:16:20.213", "label": "RACHEL_and_JON"},
+    {"start": "0:16:20.213", "end": "0:16:49.610", "label": "COMING_UP"},
+    {"start": "0:16:49.610", "end": "0:23:38.820", "label": "RICKY_and_XIMENA"},
+    {"start": "0:23:38.820", "end": "0:30:16.050", "label": "DARCEY_and_JESSE"},
+    {"start": "0:30:16.050", "end": "0:30:32.930", "label": "COMING_UP"},
+    {"start": "0:30:32.930", "end": "0:35:58.260", "label": "RACHEL_and_JON"},
+    {"start": "0:35:58.260", "end": "0:36:18.380", "label": "COMING_UP"},
+    {"start": "0:36:18.380", "end": "0:43:03.680", "label": "PAUL_and_KARINE"},
+    {"start": "0:43:03.680", "end": "0:43:47.560", "label": "COMING_UP"},
+    {"start": "0:43:47.560", "end": "0:48:15.730", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:48:15.730", "end": "0:52:53.170", "label": "RICKY_and_XIMENA"},
+    {"start": "0:52:53.170", "end": "0:53:21.530", "label": "COMING_UP"},
+    {"start": "0:53:21.530", "end": "0:57:03.690", "label": "RACHEL_and_JON"},
+    {"start": "0:57:03.690", "end": "1:02:20.670", "label": "PAUL_and_KARINE"},
+    {"start": "1:02:20.670", "end": "1:02:37.250", "label": "COMING_UP"},
+    {"start": "1:02:37.250", "end": "1:07:47.360", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:07:47.360", "end": "1:08:15.660", "label": "COMING_UP"},
+    {"start": "1:08:15.660", "end": "1:13:28.040", "label": "RICKY_and_XIMENA"},
+    {"start": "1:13:28.040", "end": "1:15:35.200", "label": "DARCEY_and_JESSE"},
+    {"start": "1:15:35.200", "end": "1:15:44.040", "label": "BUMPER"},
+    {"start": "1:15:44.040", "end": "1:20:07.740", "label": "DARCEY_and_JESSE"},
+    {"start": "1:20:07.740", "end": "1:24:13.920", "label": "RACHEL_and_JON"},
+    {"start": "1:24:13.920", "end": "1:26:16.264", "label": "PREVIEW"}
+   ]
+  },
+  "S02E02": {
+   "title": "Face To Face",
+   "source": {
+    "file": "90.Day.Fiance.Before.the.90.Days.S02E02.Face.To.Face.1080p.WEB-DL.AAC2.0.H.264-BTN.mkv",
+    "size": 3194198950,
+    "duration": 5055.99
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:02:14.267", "label": "COLD_OPEN"},
+    {"start": "0:02:14.267", "end": "0:05:54.421", "label": "RACHEL_and_JON"},
+    {"start": "0:05:54.421", "end": "0:11:22.649", "label": "PAUL_and_KARINE"},
+    {"start": "0:11:22.649", "end": "0:11:53.146", "label": "COMING_UP"},
+    {"start": "0:11:53.146", "end": "0:17:15.570", "label": "TARIK_and_HAZEL"},
+    {"start": "0:17:15.570", "end": "0:22:04.260", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:22:04.260", "end": "0:22:32.280", "label": "COMING_UP"},
+    {"start": "0:22:32.280", "end": "0:25:51.850", "label": "RICKY_and_XIMENA"},
+    {"start": "0:25:51.850", "end": "0:31:27.920", "label": "DARCEY_and_JESSE"},
+    {"start": "0:31:27.920", "end": "0:31:38.100", "label": "BUMPER"},
+    {"start": "0:31:38.100", "end": "0:35:05.070", "label": "DARCEY_and_JESSE"},
+    {"start": "0:35:05.070", "end": "0:39:32.100", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:39:32.100", "end": "0:40:00.030", "label": "COMING_UP"},
+    {"start": "0:40:00.030", "end": "0:43:34.950", "label": "TARIK_and_HAZEL"},
+    {"start": "0:43:34.950", "end": "0:50:11.710", "label": "RACHEL_and_JON"},
+    {"start": "0:50:11.710", "end": "0:50:41.540", "label": "COMING_UP"},
+    {"start": "0:50:41.540", "end": "0:54:26.600", "label": "PAUL_and_KARINE"},
+    {"start": "0:54:26.600", "end": "0:57:34.250", "label": "RICKY_and_XIMENA"},
+    {"start": "0:57:34.250", "end": "0:58:03.080", "label": "COMING_UP"},
+    {"start": "0:58:03.080", "end": "1:02:18.030", "label": "TARIK_and_HAZEL"},
+    {"start": "1:02:18.030", "end": "1:06:25.650", "label": "RACHEL_and_JON"},
+    {"start": "1:06:25.650", "end": "1:06:53.940", "label": "COMING_UP"},
+    {"start": "1:06:53.940", "end": "1:12:26.710", "label": "PAUL_and_KARINE"},
+    {"start": "1:12:26.710", "end": "1:18:19.130", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:18:19.130", "end": "1:18:37.280", "label": "COMING_UP"},
+    {"start": "1:18:37.280", "end": "1:23:02.380", "label": "RICKY_and_XIMENA"},
+    {"start": "1:23:02.380", "end": "1:24:15.990", "label": "PREVIEW"}
+   ]
+  },
+  "S02E03": {
+   "title": "Blindsided",
+   "source": {
+    "file": "90.Day.Fiance.Before.the.90.Days.S02E03.Blindsided.1080p.WEB-DL.AAC2.0.H.264-BTN.mkv",
+    "size": 3267668955,
+    "duration": 5176.75
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:02:35.856", "label": "COLD_OPEN"},
+    {"start": "0:02:35.856", "end": "0:06:05.732", "label": "RICKY_and_XIMENA"},
+    {"start": "0:06:05.732", "end": "0:10:37.670", "label": "RACHEL_and_JON"},
+    {"start": "0:10:37.670", "end": "0:12:36.823", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:12:36.823", "end": "0:12:47.000", "label": "BUMPER"},
+    {"start": "0:12:47.000", "end": "0:15:26.225", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:15:26.225", "end": "0:21:41.500", "label": "PAUL_and_KARINE"},
+    {"start": "0:21:41.500", "end": "0:22:09.600", "label": "COMING_UP"},
+    {"start": "0:22:09.600", "end": "0:28:24.900", "label": "TARIK_and_HAZEL"},
+    {"start": "0:28:24.900", "end": "0:32:25.840", "label": "DARCEY_and_JESSE"},
+    {"start": "0:32:25.840", "end": "0:32:55.810", "label": "COMING_UP"},
+    {"start": "0:32:55.810", "end": "0:38:31.940", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:38:31.940", "end": "0:42:18.270", "label": "RACHEL_and_JON"},
+    {"start": "0:42:18.270", "end": "0:42:45.430", "label": "COMING_UP"},
+    {"start": "0:42:45.430", "end": "0:46:36.460", "label": "TARIK_and_HAZEL"},
+    {"start": "0:46:36.460", "end": "0:52:43.990", "label": "RICKY_and_XIMENA"},
+    {"start": "0:52:43.990", "end": "0:53:27.170", "label": "COMING_UP"},
+    {"start": "0:53:27.170", "end": "0:58:13.490", "label": "RACHEL_and_JON"},
+    {"start": "0:58:13.490", "end": "1:01:59.010", "label": "PAUL_and_KARINE"},
+    {"start": "1:01:59.010", "end": "1:02:08.790", "label": "BUMPER"},
+    {"start": "1:02:08.790", "end": "1:05:36.870", "label": "PAUL_and_KARINE"},
+    {"start": "1:05:36.870", "end": "1:11:40.160", "label": "DARCEY_and_JESSE"},
+    {"start": "1:11:40.160", "end": "1:12:08.460", "label": "COMING_UP"},
+    {"start": "1:12:08.460", "end": "1:17:46.230", "label": "TARIK_and_HAZEL"},
+    {"start": "1:17:46.230", "end": "1:21:19.610", "label": "RACHEL_and_JON"},
+    {"start": "1:21:19.610", "end": "1:21:40.930", "label": "COMING_UP"},
+    {"start": "1:21:40.930", "end": "1:25:00.060", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:25:00.060", "end": "1:26:16.750", "label": "PREVIEW"}
+   ]
+  },
+  "S02E04": {
+   "title": "Family Ties",
+   "source": {
+    "file": "90.Day.Fiance.Before.the.90.Days.S02E04.Family.Ties.1080p.WEB-DL.AAC2.0.H.264-BTN.mkv",
+    "size": 3261418937,
+    "duration": 5176.715
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:02:34.087", "label": "COLD_OPEN"},
+    {"start": "0:02:34.087", "end": "0:09:37.143", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:09:37.143", "end": "0:14:38.077", "label": "DARCEY_and_JESSE"},
+    {"start": "0:14:38.077", "end": "0:14:48.221", "label": "BUMPER"},
+    {"start": "0:14:48.221", "end": "0:19:27.930", "label": "DARCEY_and_JESSE"},
+    {"start": "0:19:27.930", "end": "0:24:34.440", "label": "RICKY_and_XIMENA"},
+    {"start": "0:24:34.440", "end": "0:25:03.900", "label": "COMING_UP"},
+    {"start": "0:25:03.900", "end": "0:29:54.960", "label": "PAUL_and_KARINE"},
+    {"start": "0:29:54.960", "end": "0:34:22.430", "label": "TARIK_and_HAZEL"},
+    {"start": "0:34:22.430", "end": "0:34:54.730", "label": "COMING_UP"},
+    {"start": "0:34:54.730", "end": "0:40:11.080", "label": "RACHEL_and_JON"},
+    {"start": "0:40:11.080", "end": "0:44:04.640", "label": "DARCEY_and_JESSE"},
+    {"start": "0:44:04.640", "end": "0:44:21.830", "label": "COMING_UP"},
+    {"start": "0:44:21.830", "end": "0:49:23.560", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:49:23.560", "end": "0:49:51.620", "label": "COMING_UP"},
+    {"start": "0:49:51.620", "end": "0:55:43.740", "label": "TARIK_and_HAZEL"},
+    {"start": "0:55:43.740", "end": "0:59:31.740", "label": "PAUL_and_KARINE"},
+    {"start": "0:59:31.740", "end": "0:59:55.890", "label": "COMING_UP"},
+    {"start": "0:59:55.890", "end": "1:04:17.820", "label": "RACHEL_and_JON"},
+    {"start": "1:04:17.820", "end": "1:07:31.950", "label": "RICKY_and_XIMENA"},
+    {"start": "1:07:31.950", "end": "1:08:00.610", "label": "COMING_UP"},
+    {"start": "1:08:00.610", "end": "1:11:26.020", "label": "PAUL_and_KARINE"},
+    {"start": "1:11:26.020", "end": "1:17:49.900", "label": "TARIK_and_HAZEL"},
+    {"start": "1:17:49.900", "end": "1:18:08.880", "label": "COMING_UP"},
+    {"start": "1:18:08.880", "end": "1:25:01.730", "label": "DARCEY_and_JESSE"},
+    {"start": "1:25:01.730", "end": "1:26:16.715", "label": "PREVIEW"}
+   ]
+  },
+  "S02E05": {
+   "title": "Seeds of Doubt",
+   "source": {
+    "file": "90.Day.Fiance.Before.the.90.Days.S02E05.Seeds.of.Doubt.1080p.WEB-DL.AAC2.0.H.264-BTN.mkv",
+    "size": 3267255901,
+    "duration": 5177.226
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:02:31.018", "label": "COLD_OPEN"},
+    {"start": "0:02:31.018", "end": "0:08:21.601", "label": "RACHEL_and_JON"},
+    {"start": "0:08:21.601", "end": "0:12:50.136", "label": "PAUL_and_KARINE"},
+    {"start": "0:12:50.136", "end": "0:13:17.063", "label": "COMING_UP"},
+    {"start": "0:13:17.063", "end": "0:17:57.240", "label": "RICKY_and_XIMENA"},
+    {"start": "0:17:57.240", "end": "0:22:16.370", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:22:16.370", "end": "0:22:47.470", "label": "COMING_UP"},
+    {"start": "0:22:47.470", "end": "0:29:20.690", "label": "DARCEY_and_JESSE"},
+    {"start": "0:29:20.690", "end": "0:33:05.220", "label": "TARIK_and_HAZEL"},
+    {"start": "0:33:05.220", "end": "0:33:35.150", "label": "COMING_UP"},
+    {"start": "0:33:35.150", "end": "0:39:45.580", "label": "PAUL_and_KARINE"},
+    {"start": "0:39:45.580", "end": "0:45:27.690", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:45:27.690", "end": "0:45:47.880", "label": "COMING_UP"},
+    {"start": "0:45:47.880", "end": "0:50:48.410", "label": "RACHEL_and_JON"},
+    {"start": "0:50:48.410", "end": "0:51:17.470", "label": "COMING_UP"},
+    {"start": "0:51:17.470", "end": "0:56:00.260", "label": "PAUL_and_KARINE"},
+    {"start": "0:56:00.260", "end": "1:01:24.250", "label": "RICKY_and_XIMENA"},
+    {"start": "1:01:24.250", "end": "1:01:43.730", "label": "COMING_UP"},
+    {"start": "1:01:43.730", "end": "1:07:18.300", "label": "TARIK_and_HAZEL"},
+    {"start": "1:07:18.300", "end": "1:07:51.230", "label": "COMING_UP"},
+    {"start": "1:07:51.230", "end": "1:13:07.480", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:13:07.480", "end": "1:18:48.320", "label": "PAUL_and_KARINE"},
+    {"start": "1:18:48.320", "end": "1:19:06.180", "label": "COMING_UP"},
+    {"start": "1:19:06.180", "end": "1:25:06.900", "label": "DARCEY_and_JESSE"},
+    {"start": "1:25:06.900", "end": "1:26:17.226", "label": "PREVIEW"}
+   ]
+  },
+  "S02E06": {
+   "title": "Trust a Try",
+   "source": {
+    "file": "90.Day.Fiance.Before.the.90.Days.S02E06.Trust.a.Try.1080p.WEB-DL.AAC2.0.H.264-BTN.mkv",
+    "size": 3263211083,
+    "duration": 5176.773
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:02:39.092", "label": "COLD_OPEN"},
+    {"start": "0:02:39.092", "end": "0:07:57.380", "label": "DARCEY_and_JESSE"},
+    {"start": "0:07:57.380", "end": "0:12:56.876", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:12:56.876", "end": "0:13:27.307", "label": "COMING_UP"},
+    {"start": "0:13:27.307", "end": "0:18:47.260", "label": "TARIK_and_HAZEL"},
+    {"start": "0:18:47.260", "end": "0:23:02.850", "label": "RACHEL_and_JON"},
+    {"start": "0:23:02.850", "end": "0:23:31.180", "label": "COMING_UP"},
+    {"start": "0:23:31.180", "end": "0:29:34.610", "label": "RICKY_and_XIMENA"},
+    {"start": "0:29:34.610", "end": "0:35:16.410", "label": "PAUL_and_KARINE"},
+    {"start": "0:35:16.410", "end": "0:35:26.320", "label": "BUMPER"},
+    {"start": "0:35:26.320", "end": "0:41:16.340", "label": "PAUL_and_KARINE"},
+    {"start": "0:41:16.340", "end": "0:45:13.580", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:45:13.580", "end": "0:45:31.660", "label": "COMING_UP"},
+    {"start": "0:45:31.660", "end": "0:49:29.170", "label": "DARCEY_and_JESSE"},
+    {"start": "0:49:29.170", "end": "0:50:00.500", "label": "COMING_UP"},
+    {"start": "0:50:00.500", "end": "0:55:34.500", "label": "RICKY_and_XIMENA"},
+    {"start": "0:55:34.500", "end": "0:59:50.750", "label": "RACHEL_and_JON"},
+    {"start": "0:59:50.750", "end": "1:00:33.600", "label": "COMING_UP"},
+    {"start": "1:00:33.600", "end": "1:05:38.400", "label": "TARIK_and_HAZEL"},
+    {"start": "1:05:38.400", "end": "1:08:55.030", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:08:55.030", "end": "1:09:26.360", "label": "COMING_UP"},
+    {"start": "1:09:26.360", "end": "1:12:14.930", "label": "RICKY_and_XIMENA"},
+    {"start": "1:12:14.930", "end": "1:17:43.390", "label": "RACHEL_and_JON"},
+    {"start": "1:17:43.390", "end": "1:18:00.410", "label": "COMING_UP"},
+    {"start": "1:18:00.410", "end": "1:24:48.980", "label": "DARCEY_and_JESSE"},
+    {"start": "1:24:48.980", "end": "1:26:16.773", "label": "PREVIEW"}
+   ]
+  },
+  "S02E07": {
+   "title": "Truth or Lie",
+   "source": {
+    "file": "90.Day.Fiance.Before.the.90.Days.S02E07.Truth.or.Lie.1080p.WEB-DL.AAC2.0.H.264-BTN.mkv",
+    "size": 3261825952,
+    "duration": 5176.433
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:02:44.698", "label": "COLD_OPEN"},
+    {"start": "0:02:44.698", "end": "0:07:33.250", "label": "DARCEY_and_JESSE"},
+    {"start": "0:07:33.250", "end": "0:13:05.885", "label": "MARTA_and_DAYA"},
+    {"start": "0:13:05.885", "end": "0:13:40.286", "label": "COMING_UP"},
+    {"start": "0:13:40.286", "end": "0:17:52.700", "label": "RACHEL_and_JON"},
+    {"start": "0:17:52.700", "end": "0:22:11.300", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:22:11.300", "end": "0:22:21.210", "label": "BUMPER"},
+    {"start": "0:22:21.210", "end": "0:25:44.740", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:25:44.740", "end": "0:30:03.240", "label": "PAUL_and_KARINE"},
+    {"start": "0:30:03.240", "end": "0:30:13.180", "label": "BUMPER"},
+    {"start": "0:30:13.180", "end": "0:33:18.560", "label": "PAUL_and_KARINE"},
+    {"start": "0:33:18.560", "end": "0:37:42.090", "label": "RICKY_and_XIMENA"},
+    {"start": "0:37:42.090", "end": "0:38:13.990", "label": "COMING_UP"},
+    {"start": "0:38:13.990", "end": "0:41:58.250", "label": "DARCEY_and_JESSE"},
+    {"start": "0:41:58.250", "end": "0:46:48.570", "label": "RACHEL_and_JON"},
+    {"start": "0:46:48.570", "end": "0:47:23.010", "label": "COMING_UP"},
+    {"start": "0:47:23.010", "end": "0:51:59.380", "label": "MARTA_and_DAYA"},
+    {"start": "0:51:59.380", "end": "0:56:20.610", "label": "PAUL_and_KARINE"},
+    {"start": "0:56:20.610", "end": "0:56:51.580", "label": "COMING_UP"},
+    {"start": "0:56:51.580", "end": "1:01:09.970", "label": "RACHEL_and_JON"},
+    {"start": "1:01:09.970", "end": "1:05:37.870", "label": "RICKY_and_XIMENA"},
+    {"start": "1:05:37.870", "end": "1:05:47.980", "label": "BUMPER"},
+    {"start": "1:05:47.980", "end": "1:08:55.470", "label": "RICKY_and_XIMENA"},
+    {"start": "1:08:55.470", "end": "1:13:41.500", "label": "DARCEY_and_JESSE"},
+    {"start": "1:13:41.500", "end": "1:14:14.950", "label": "COMING_UP"},
+    {"start": "1:14:14.950", "end": "1:19:28.200", "label": "RACHEL_and_JON"},
+    {"start": "1:19:28.200", "end": "1:24:39.980", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:24:39.980", "end": "1:26:16.433", "label": "PREVIEW"}
+   ]
+  },
+  "S02E08": {
+   "title": "Expecting the Unexpected",
+   "source": {
+    "file": "90.Day.Fiance.Before.the.90.Days.S02E08.Expecting.the.Unexpected.1080p.WEB-DL.AAC2.0.H.264-BTN.mkv",
+    "size": 3265539878,
+    "duration": 5176.614
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:03:17.431", "label": "COLD_OPEN"},
+    {"start": "0:03:17.431", "end": "0:07:08.630", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:07:08.630", "end": "0:12:16.936", "label": "RICKY_and_XIMENA"},
+    {"start": "0:12:16.936", "end": "0:12:50.436", "label": "COMING_UP"},
+    {"start": "0:12:50.436", "end": "0:16:42.200", "label": "DARCEY_and_JESSE"},
+    {"start": "0:16:42.200", "end": "0:22:29.010", "label": "RACHEL_and_JON"},
+    {"start": "0:22:29.010", "end": "0:22:58.440", "label": "COMING_UP"},
+    {"start": "0:22:58.440", "end": "0:28:39.920", "label": "TARIK_and_HAZEL"},
+    {"start": "0:28:39.920", "end": "0:34:18.960", "label": "MARTA_and_DAYA"},
+    {"start": "0:34:18.960", "end": "0:35:07.970", "label": "COMING_UP"},
+    {"start": "0:35:07.970", "end": "0:39:03.940", "label": "PAUL_and_KARINE"},
+    {"start": "0:39:03.940", "end": "0:42:46.430", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:42:46.430", "end": "0:43:03.180", "label": "COMING_UP"},
+    {"start": "0:43:03.180", "end": "0:49:56.590", "label": "DARCEY_and_JESSE"},
+    {"start": "0:49:56.590", "end": "0:50:31.200", "label": "COMING_UP"},
+    {"start": "0:50:31.200", "end": "0:54:48.020", "label": "TARIK_and_HAZEL"},
+    {"start": "0:54:48.020", "end": "1:01:43.130", "label": "RACHEL_and_JON"},
+    {"start": "1:01:43.130", "end": "1:02:19.800", "label": "COMING_UP"},
+    {"start": "1:02:19.800", "end": "1:07:19.270", "label": "RICKY_and_XIMENA"},
+    {"start": "1:07:19.270", "end": "1:07:40.720", "label": "COMING_UP"},
+    {"start": "1:07:40.720", "end": "1:12:33.780", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:12:33.780", "end": "1:17:34.680", "label": "DARCEY_and_JESSE"},
+    {"start": "1:17:34.680", "end": "1:17:49.530", "label": "COMING_UP"},
+    {"start": "1:17:49.530", "end": "1:24:38.310", "label": "PAUL_and_KARINE"},
+    {"start": "1:24:38.310", "end": "1:26:16.614", "label": "PREVIEW"}
+   ]
+  },
+  "S02E09": {
+   "title": "The Things We Do for Love",
+   "source": {
+    "file": "90.Day.Fiance.Before.the.90.Days.S02E09.The.Things.We.Do.for.Love.1080p.WEB-DL.AAC2.0.H.264-BTN.mkv",
+    "size": 3259893135,
+    "duration": 5176.19
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:03:32.145", "label": "COLD_OPEN"},
+    {"start": "0:03:32.145", "end": "0:07:33.853", "label": "RACHEL_and_JON"},
+    {"start": "0:07:33.853", "end": "0:12:12.432", "label": "TARIK_and_HAZEL"},
+    {"start": "0:12:12.432", "end": "0:16:09.735", "label": "DARCEY_and_JESSE"},
+    {"start": "0:16:09.735", "end": "0:16:37.230", "label": "COMING_UP"},
+    {"start": "0:16:37.230", "end": "0:19:59.300", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:19:59.300", "end": "0:24:03.780", "label": "PAUL_and_KARINE"},
+    {"start": "0:24:03.780", "end": "0:24:24.400", "label": "COMING_UP"},
+    {"start": "0:24:24.400", "end": "0:29:32.570", "label": "RICKY_and_XIMENA"},
+    {"start": "0:29:32.570", "end": "0:30:01.870", "label": "COMING_UP"},
+    {"start": "0:30:01.870", "end": "0:33:53.830", "label": "MARTA_and_DAYA"},
+    {"start": "0:33:53.830", "end": "0:37:24.180", "label": "RACHEL_and_JON"},
+    {"start": "0:37:24.180", "end": "0:37:58.180", "label": "COMING_UP"},
+    {"start": "0:37:58.180", "end": "0:43:00.110", "label": "TARIK_and_HAZEL"},
+    {"start": "0:43:00.110", "end": "0:43:33.010", "label": "COMING_UP"},
+    {"start": "0:43:33.010", "end": "0:46:17.680", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:46:17.680", "end": "0:52:05.490", "label": "RICKY_and_XIMENA"},
+    {"start": "0:52:05.490", "end": "0:52:38.620", "label": "COMING_UP"},
+    {"start": "0:52:38.620", "end": "0:58:29.610", "label": "RACHEL_and_JON"},
+    {"start": "0:58:29.610", "end": "1:04:33.970", "label": "TARIK_and_HAZEL"},
+    {"start": "1:04:33.970", "end": "1:05:18.480", "label": "COMING_UP"},
+    {"start": "1:05:18.480", "end": "1:11:00.360", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:11:00.360", "end": "1:17:50.870", "label": "PAUL_and_KARINE"},
+    {"start": "1:17:50.870", "end": "1:24:38.940", "label": "DARCEY_and_JESSE"},
+    {"start": "1:24:38.940", "end": "1:26:16.190", "label": "PREVIEW"}
+   ]
+  },
+  "S02E11": {
+   "title": "Goodbye for Now",
+   "source": {
+    "file": "90.Day.Fiance.Before.the.90.Days.S02E11.Goodbye.for.Now.1080p.WEB-DL.AAC2.0.H.264-BTN.mkv",
+    "size": 3261401895,
+    "duration": 5176.549
+   },
+   "cuts": [
+    {"start": "0:00:00.000", "end": "0:03:24.504", "label": "COLD_OPEN"},
+    {"start": "0:03:24.504", "end": "0:08:24.371", "label": "RACHEL_and_JON"},
+    {"start": "0:08:24.371", "end": "0:14:34.640", "label": "PAUL_and_KARINE"},
+    {"start": "0:14:34.640", "end": "0:18:03.650", "label": "DARCEY_and_JESSE"},
+    {"start": "0:18:03.650", "end": "0:18:31.910", "label": "COMING_UP"},
+    {"start": "0:18:31.910", "end": "0:22:50.240", "label": "RICKY_and_XIMENA"},
+    {"start": "0:22:50.240", "end": "0:23:25.000", "label": "COMING_UP"},
+    {"start": "0:23:25.000", "end": "0:30:22.750", "label": "TARIK_and_HAZEL"},
+    {"start": "0:30:22.750", "end": "0:34:44.720", "label": "ANGELA_and_MICHAEL"},
+    {"start": "0:34:44.720", "end": "0:35:23.220", "label": "COMING_UP"},
+    {"start": "0:35:23.220", "end": "0:39:14.320", "label": "RACHEL_and_JON"},
+    {"start": "0:39:14.320", "end": "0:43:07.990", "label": "MARTA_and_DAYA"},
+    {"start": "0:43:07.990", "end": "0:43:26.270", "label": "COMING_UP"},
+    {"start": "0:43:26.270", "end": "0:48:15.430", "label": "DARCEY_and_JESSE"},
+    {"start": "0:48:15.430", "end": "0:48:47.090", "label": "COMING_UP"},
+    {"start": "0:48:47.090", "end": "0:53:20.830", "label": "RICKY_and_XIMENA"},
+    {"start": "0:53:20.830", "end": "0:57:58.810", "label": "RACHEL_and_JON"},
+    {"start": "0:57:58.810", "end": "0:58:30.270", "label": "COMING_UP"},
+    {"start": "0:58:30.270", "end": "1:03:20.460", "label": "TARIK_and_HAZEL"},
+    {"start": "1:03:20.460", "end": "1:09:32.440", "label": "DARCEY_and_JESSE"},
+    {"start": "1:09:32.440", "end": "1:10:04.700", "label": "COMING_UP"},
+    {"start": "1:10:04.700", "end": "1:13:43.920", "label": "PAUL_and_KARINE"},
+    {"start": "1:13:43.920", "end": "1:20:36.200", "label": "RACHEL_and_JON"},
+    {"start": "1:20:36.200", "end": "1:20:53.610", "label": "COMING_UP"},
+    {"start": "1:20:53.610", "end": "1:24:34.000", "label": "ANGELA_and_MICHAEL"},
+    {"start": "1:24:34.000", "end": "1:26:16.549", "label": "PREVIEW"}
+   ]
+  }
+ }
+}
